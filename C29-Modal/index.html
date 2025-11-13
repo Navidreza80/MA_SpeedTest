@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+      }
+      #modal {
+        width: 500px;
+        border: 1px solid #ccc;
+        height: 400px;
+        display: none;
+        position: absolute;
+        background: white;
+        justify-content: center;
+        align-items: center;
+      }
+      #container {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 100vh;
+      }
+    </style>
+  </head>
+  <body id="root">
+    <div id="container">
+      <div id="modal">
+        <button onclick="toggleModal()">Close modal</button>
+      </div>
+      <button onclick="toggleModal()">Show modal</button>
+    </div>
+
+    <script>
+      let status = "closed";
+      function toggleModal() {
+        if (status == "closed") {
+          document.getElementById("container").style.background = "black";
+          document.getElementById("container").style.opacity = "0.5";
+          document.getElementById("modal").style.display = "flex";
+          status = "open";
+        } else if (status == "open") {
+          document.getElementById("container").style.background = "white";
+          document.getElementById("container").style.opacity = "1";
+          document.getElementById("modal").style.display = "none";
+          status = "closed";
+        }
+      }
+    </script>
+  </body>
+</html>

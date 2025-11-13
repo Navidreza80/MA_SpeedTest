@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      function getType(value) {
+        
+        if (Array.isArray(value)) {
+          return "array";
+        }
+        if (typeof value == "undefined") {
+          return "undefined";
+        }
+        if (!value) {
+          return "null";
+        }
+        const currentType = typeof value;
+        return currentType;
+      }
+    </script>
+
+    <script src="test.js"></script>
+  </body>
+</html>

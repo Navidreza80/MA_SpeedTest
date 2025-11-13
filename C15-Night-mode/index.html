@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      #content {
+        position: fixed;
+        inset: 0;
+        background-color: white;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      #content.dark {
+        background-color: black;
+        color: white;
+      }
+      #text {
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="content">
+      <div id="text" onclick="toggleTheme()">We're in light mode</div>
+    </div>
+
+    <script>
+      status = 0;
+      function toggleTheme() {
+        if (status == 0) {
+          content.className = "dark";
+          text.innerHTML = "We're in dark mode";
+          status = 1;
+        } else if (status == 1) {
+          content.className = "";
+          text.innerHTML = "We're in light mode";
+          status = 0;
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Todo list</title>
+    <style>
+      .container {
+        display: flex;
+        justify-content: flex-start;
+        align-items: center;
+      }
+      .item1:checked ~ .label-item1 {
+        text-decoration: line-through;
+        font-style: italic;
+      }
+      .item2:checked ~ .label-item2 {
+        text-decoration: line-through;
+        font-style: italic;
+      }
+      .item3:checked ~ .label-item3 {
+        text-decoration: line-through;
+        font-style: italic;
+      }
+      .item4:checked ~ .label-item4 {
+        text-decoration: line-through;
+        font-style: italic;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1>Todo List</h1>
+    <div class="container">
+      <input type="checkbox" class="item1" id="item1" />
+      <label for="item1" class="label-item1">Item 1</label>
+    </div>
+    <div class="container">
+      <input type="checkbox" class="item2" id="item2" />
+      <label for="item2" class="label-item2">Item 2</label>
+    </div>
+    <div class="container">
+      <input type="checkbox" class="item3" id="item3" />
+      <label for="item3" class="label-item3">Item 3</label>
+    </div>
+    <div class="container">
+      <input type="checkbox" class="item4" id="item4" />
+      <label for="item4" class="label-item4">Item 4</label>
+    </div>
+  </body>
+</html>

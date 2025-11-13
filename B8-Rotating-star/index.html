@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Sticky footer</title>
+    <style>
+      .star {
+        width: 80px;
+        height: 80px;
+        background-color: yellow;
+        animation: linear rotate 3s infinite;
+        margin: 100px auto;
+        clip-path: polygon(
+          50% 0,
+          calc(50% * (1 + sin(0.4turn))) calc(50% * (1 - cos(0.4turn))),
+          calc(50% * (1 - sin(0.2turn))) calc(50% * (1 - cos(0.2turn))),
+          calc(50% * (1 + sin(0.2turn))) calc(50% * (1 - cos(0.2turn))),
+          calc(50% * (1 - sin(0.4turn))) calc(50% * (1 - cos(0.4turn)))
+        );
+      }
+      @keyframes rotate {
+        to {
+          rotate: 360deg;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="star" />
+  </body>
+</html>
